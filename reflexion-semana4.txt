@@ -1,0 +1,10 @@
+¿Por qué es importante que las comunidades o iniciativas ciudadanas puedan construir herramientas tecnológicas propias 
+utilizando tecnologías abiertas como Node.js?
+Siento que es muy útil para las comunidades usar herramientas tecnológicas como Node.js,
+ ya que es una herramienta muy valiosa para crear páginas web.
+También ayuda a entender cómo funcionan los servidores o el inicio de sesión dentro de una página.
+Estas herramientas se convierten en grandes aliadas para crear nuevas soluciones para las personas que las necesiten.
+Además, Node.js nos permite comprender cómo una página recibe solicitudes y devuelve respuestas rápidamente.
+Aprender este tipo de tecnologías abiertas ayuda a que más personas se unan a proyectos digitales.
+Por eso, Node.js y otras herramientas tecnológicas son importantes para desarrollar nuevas ideas y mejorar el acceso
+ a la información.
